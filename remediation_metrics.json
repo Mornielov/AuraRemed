@@ -1,0 +1,37 @@
+[
+    {
+        "filename": "vuln_command_injection.py",
+        "initial_vulnerabilities": 0,
+        "iterations_required": 2,
+        "final_vulnerabilities": 0,
+        "status": "Secured"
+    },
+    {
+        "filename": "vuln_hardcoded_jwt.py",
+        "initial_vulnerabilities": 2,
+        "iterations_required": 3,
+        "final_vulnerabilities": 0,
+        "status": "Secured"
+    },
+    {
+        "filename": "vuln_insecure_pickle.py",
+        "initial_vulnerabilities": 1,
+        "iterations_required": 2,
+        "final_vulnerabilities": 0,
+        "status": "Secured"
+    },
+    {
+        "filename": "vuln_path_traversal.py",
+        "initial_vulnerabilities": 0,
+        "iterations_required": 2,
+        "final_vulnerabilities": 0,
+        "status": "Secured"
+    },
+    {
+        "filename": "vuln_sql_injection.py",
+        "initial_vulnerabilities": 2,
+        "iterations_required": 2,
+        "final_vulnerabilities": 0,
+        "status": "Secured"
+    }
+]
